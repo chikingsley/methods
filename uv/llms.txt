@@ -1,0 +1,33 @@
+# uv - Python Package and Project Manager
+
+## Overview
+
+"uv is an extremely fast Python package and project manager, written in Rust." It serves as a comprehensive replacement for multiple Python tools, consolidating functionality that previously required separate utilities.
+
+## Core Capabilities
+
+uv enables developers to:
+- Install and manage Python dependencies
+- Execute scripts and manage virtual environments
+- Build and publish packages
+- Install Python versions directly
+
+The tool offers dual interfaces: a pip-compatible CLI and a modern project management system with lockfile and workspace capabilities.
+
+## Documentation Structure
+
+The official documentation is organized into several key sections:
+
+**Getting Started** covers installation, initial setup, and feature overview.
+
+**Guides** provide practical walkthroughs for common tasks including Python installation, package publishing, project workflows, script execution, and tool usage.
+
+**Integrations** document how uv works with popular platforms and services like Docker, GitHub Actions, AWS Lambda, FastAPI, Jupyter, and PyTorch.
+
+**Projects** explains configuration, dependency management, building distributions, workspace usage, and file structure.
+
+**Features** detail advanced capabilities including build backends, caching, package indexes, Python version management, and authentication.
+
+**The pip interface** covers pip compatibility and environment management.
+
+**Reference** provides command documentation, environment variables, settings, and storage information.
